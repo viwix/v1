@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLOP UNIVERSITY DINING | STAY ICONIC</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+<body>
+
+    <!-- Dynamic Flight Background -->
+    <div class="flight-bg">
+        <div class="clouds" id="cloud-container"></div>
+        <div class="speed-lines" id="speed-lines-container"></div>
+    </div>
+
+    <!-- Floating Stickers -->
+    <div class="sticker-container" id="sticker-container"></div>
+
+    <!-- Toast Notifications -->
+    <div id="toast-container"></div>
+
+    <header id="main-header">
+        <div class="container nav" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+            <a href="#" class="logo" style="font-family: 'Epilogue'; font-weight: 900; font-size: 1.5rem; letter-spacing: 2px;" data-en="FLOP DINER" data-zh="佛羅普餐廳">佛羅普餐廳</a>
+            <div class="nav-links" style="display: flex; gap: 30px; align-items: center;">
+                <a href="#menu" class="label-bold" data-en="THE ICONIC MENU" data-zh="標誌性菜單">標誌性菜單</a>
+                <a href="#vibes" class="label-bold" data-en="CABIN VIBES" data-zh="客艙氛圍">客艙氛圍</a>
+                <a href="#location" class="label-bold" data-en="LOCATION" data-zh="地點">地點</a>
+            </div>
+            <div style="display: flex; gap: 20px; align-items: center;">
+                <button id="lang-switch" class="btn btn-secondary" style="padding: 8px 12px; font-size: 10px;" onclick="toggleLanguage()">EN / ZH</button>
+                <div class="cart-icon" style="position: relative; cursor: pointer;">
+                    <span class="material-symbols-outlined">shopping_bag</span>
+                    <span id="cart-count" style="position: absolute; top: -8px; right: -8px; background: var(--primary-container); font-size: 10px; padding: 2px 6px; border-radius: 10px; font-weight: bold;">0</span>
+                </div>
+                <button class="btn btn-primary" style="padding: 10px 20px; font-size: 12px; white-space: nowrap;" data-en="ORDER NOW" data-zh="立即訂餐" onclick="showToast(currentLang === 'en' ? 'Manifesting your order... 💅' : '訂單顯化中... 💅')">立即訂餐</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" style="text-align: center;">
+            <div class="container hero-content" style="margin: 0 auto;">
+                <div class="badge" data-en="FLOP DINER - HIGH SPEED DINING" data-zh="佛羅普餐廳 - 高速用餐體驗">佛羅普餐廳 - 高速用餐體驗</div>
+                <h1 class="headline-xl hero-title">
+                    <span data-en="FLOP DINER" data-zh="佛羅普餐廳">佛羅普餐廳</span>
+                    <span data-en="STAY ICONIC" data-zh="保持標誌性">保持標誌性</span>
+                </h1>
+                <p class="hero-desc" style="margin: 30px auto 50px;" data-en="If you're in your flop era, keep walking. We only serve main character energy and delicacies for the baddest of baddies. Speed delivery through the clouds." data-zh="如果你正處於低谷期，請繼續往前走。我們只為最頂尖的人提供標誌性的美味。雲端高速配送。">
+                    如果你正處於低谷期，請繼續往前走。我們只為最頂尖的人提供標誌性的美味。雲端高速配送。
+                </p>
+                <div style="display: flex; gap: 20px; justify-content: center;">
+                    <a href="#menu" class="btn btn-primary">
+                        <span data-en="START SLAYING" data-zh="開始閃耀">開始閃耀</span>
+                        <span class="material-symbols-outlined">auto_awesome</span>
+                    </a>
+                    <a href="#vibes" class="btn btn-secondary" data-en="CABIN VIBES" data-zh="客艙氛圍">客艙氛圍</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="container">
+            <h2 class="headline-lg" style="text-align: center; margin-bottom: 60px;" data-en="THE ICONIC MENU" data-zh="標誌性菜單">標誌性菜單</h2>
+            <div class="grid">
+                <!-- Card 1 -->
+                <div class="glass-panel card rim-light">
+                    <div class="card-img">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHIEUFNIvMA5niXQsFOUYFQgoTToRGVLHL4eiLHNDS7xq-KKs8qkfG8ragtTvuuUdh1Jy6GDnrt-gfLDJiVhWiY2JIAC89IkGitzJ3MB2Qdt8GGW4DsSaFt6r3AtK9eyc3bPmb20DlJH5clsAPkO9yQ1VTxWf_Ik3vAYpJtFuVb0pCp7T9r-I1SrRqTZ2qTh-1UKn_P4KqYSYuNXR0QCcMxpF_wp417iG-Cg_Mymzmgiza9rQgIIg_37hT8_Q6jCX6x7TBE_YFxDis" alt="Potaxio Platter">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="headline-md" style="color: var(--primary); margin-bottom: 8px;" data-en="The Potaxio Platter" data-zh="波塔西奧拼盤">波塔西奧拼盤</h3>
+                        <p style="color: var(--on-surface-variant); font-style: italic; margin-bottom: 20px;" data-en="Served with tasty avocado from the deepest jungles of Floptropica." data-zh="配有來自佛羅普群島深處的美味酪梨。">配有來自佛羅普群島深處的美味酪梨。</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span class="price">$24.99</span>
+                            <button class="btn btn-primary" style="padding: 12px;" onclick="addToCart('Potaxio Platter')">
+                                <span class="material-symbols-outlined">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="glass-panel card rim-light">
+                    <div class="card-img">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCe2of6dnWAqxzy4syWZUeL0TVnYSBkYiYU6hwowWtmPntn3HD0CRyB1JppeSYVn5Zw3zeXN9wuvyvZtI9k4IJ-gdLZaViQHAxRvAn0SFVAwtldxVMgxfhFT_EglB5AE1nAHDDAeX8VRCkP2suwI6rSl6ei4lg9nW8HurpM61DNWImf691CAR5yid9Mxvm4jTquke08Czksffw246cnNN5c0PQ40zyQdBsSt3NqxNNTKIbw6l0GJ0cpeC8agfrYrvXpM9bpyGyQPWF9" alt="Jiafei Pasta">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="headline-md" style="color: var(--tertiary); margin-bottom: 8px;" data-en="Jiafei's Secret Sauce" data-zh="家飛秘密醬料">家飛秘密醬料</h3>
+                        <p style="color: var(--on-surface-variant); font-style: italic; margin-bottom: 20px;" data-en="Ingredients sourced from non-flop dimensions. Tastes like success." data-zh="來自非凡維度的食材。嚐起來像成功。">來自非凡維度的食材。嚐起來像成功。</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span class="price">$32.00</span>
+                            <button class="btn btn-primary" style="padding: 12px;" onclick="addToCart('Jiafei Pasta')">
+                                <span class="material-symbols-outlined">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="glass-panel card rim-light">
+                    <div class="card-img">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPoLG7ZPQ53Ey9PN_rnSzZ1hKSo7zWCLW1bucoNCj9Mla-6HVlWMTrZX3pK3RNmfY2TPlJR7qbybo9b12Es85e58MJPfxveMl6uPmok-IGDuB5Uajd7T5sRJx9iRyEhIUknusP9gHGL3NRQ1yd72uvsqDh31XMReNMf1X8mvGFkTwpyriW4nbtZ6FAgMWiBcytAW7vd1h56mZq86LMI7HS8dEoFG7s_Wsws8RZgdBFcEtzYuwvz26dvsIL0IlsFlZ8P4uwNIlPOJ00" alt="Sweet Treats">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="headline-md" style="color: var(--primary); margin-bottom: 8px;" data-en="CupcakKe's Treats" data-zh="CupcakKe 甜點">CupcakKe 甜點</h3>
+                        <p style="color: var(--on-surface-variant); font-style: italic; margin-bottom: 20px;" data-en="Explosion of flavors that will make you feel like the main character." data-zh="味覺的爆炸，讓你感覺自己就是主角。">味覺的爆炸，讓你感覺自己就是主角。</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span class="price">$18.50</span>
+                            <button class="btn btn-primary" style="padding: 12px;" onclick="addToCart('Sweet Treats')">
+                                <span class="material-symbols-outlined">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="container" style="text-align: center;">
+            <h2 class="headline-lg" style="margin-bottom: 60px;" data-en="OUR ICONIC FEATURES" data-zh="我們的特色介紹">我們的特色介紹</h2>
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); justify-content: center; gap: 40px;">
+                <div class="glass-panel card rim-light" style="padding: 40px; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+                    <span class="material-symbols-outlined" style="font-size: 64px; color: var(--primary); margin-bottom: 24px; text-shadow: 0 0 20px rgba(255, 172, 232, 0.5);">photo_camera</span>
+                    <h3 class="headline-md" data-en="PHOTOSHOOT READY" data-zh="攝影棚等級佈景">攝影棚等級佈景</h3>
+                    <p style="color: var(--on-surface-variant); margin-top: 15px;" data-en="Every corner is designed for your next viral post." data-zh="每個角落都為你的下一篇爆紅貼文而設計。">每個角落都為你的下一篇爆紅貼文而設計。</p>
+                </div>
+                <div class="glass-panel card rim-light" style="padding: 40px; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+                    <span class="material-symbols-outlined" style="font-size: 64px; color: var(--tertiary); margin-bottom: 24px; text-shadow: 0 0 20px rgba(0, 219, 233, 0.5);">wb_sunny</span>
+                    <h3 class="headline-md" data-en="VIBE TUNED" data-zh="氛圍精準調校">氛圍精準調校</h3>
+                    <p style="color: var(--on-surface-variant); margin-top: 15px;" data-en="Scientifically tuned lighting to match your best angle." data-zh="科學調校的燈光，完美契合你的最佳角度。">科學調校的燈光，完美契合你的最佳角度。</p>
+                </div>
+                <div class="glass-panel card rim-light" style="padding: 40px; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+                    <span class="material-symbols-outlined" style="font-size: 64px; color: var(--primary-container); margin-bottom: 24px; text-shadow: 0 0 20px rgba(255, 36, 224, 0.5);">verified</span>
+                    <h3 class="headline-md" data-en="ELITE ONLY" data-zh="僅限精英進入">僅限精英進入</h3>
+                    <p style="color: var(--on-surface-variant); margin-top: 15px;" data-en="Our door policy ensures only the baddest vibes." data-zh="我們的入門政策確保只有最頂尖的氛圍。">我們的入門政策確保只有最頂尖的氛圍。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vibes Section -->
+        <section id="vibes" style="background: rgba(255, 0, 255, 0.05);">
+            <div class="container" style="display: flex; flex-wrap: wrap; gap: 60px; align-items: center;">
+                <div style="flex: 1; min-width: 300px;">
+                    <div class="glass-panel glow-pink" style="padding: 10px; border-radius: 2rem;">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCV9bTJYpONFYr_EgdgMRfx3UKvBSd4LmcS_x389fufFe60YuecczbuTaV7tGurbtd36-MUpe2MWf-xgQxU726YWNIPc7LCln118DoTCv6evoGDPSdhaK47xowJ70BllXkie_0QhOWL4SSVzzXIKNDE1sMmkb9eWJwMebYkdfz_K6rsD4aLa3tMVtPmbXqBmmKvaiAvyr5RisCdNnneqgf_Li0eE9l4GwJRSOOA5FFiTmY23GEaJ4afvmADn6zPEMd9YLL7KVsKXLaO" alt="Interior" style="width: 100%; border-radius: 1.5rem;">
+                    </div>
+                </div>
+                <div style="flex: 1; min-width: 300px;">
+                    <h2 class="headline-lg" style="margin-bottom: 30px;" data-en="MAIN CHARACTER ENERGY ONLY" data-zh="只有主角能量">只有主角能量</h2>
+                    <p style="margin-bottom: 40px; color: var(--on-surface-variant); font-size: 1.2rem;" data-en="Every table is a photoshoot. Every meal is a manifestation. Our lighting is scientifically tuned to your best angle." data-zh="每張桌子都是攝影棚。每頓飯都是一種顯化。我們的燈光經過科學調校，只為展現你最美的一面。">每張桌子都是攝影棚。每頓飯都是一種顯化。我們的燈光經過科學調校，只為展現你最美的一面。</p>
+                    <div style="display: flex; flex-direction: column; gap: 20px;">
+                        <div style="display: flex; gap: 15px; align-items: center;">
+                            <span class="material-symbols-outlined" style="color: var(--tertiary); font-size: 32px;">verified</span>
+                            <span class="label-bold" data-en="Strictly No Flops Allowed" data-zh="嚴禁凡俗之輩">嚴禁凡俗之輩</span>
+                        </div>
+                        <div style="display: flex; gap: 15px; align-items: center;">
+                            <span class="material-symbols-outlined" style="color: var(--primary); font-size: 32px;">auto_awesome</span>
+                            <span class="label-bold" data-en="Phonk Music 24/7" data-zh="24小時播放 Phonk 音樂">24小時播放 Phonk 音樂</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section id="location" class="container" style="text-align: center;">
+            <h2 class="headline-lg" style="margin-bottom: 20px;" data-en="FIND THE HIDDEN GEM" data-zh="尋找隱藏的寶石">尋找隱藏的寶石</h2>
+            <p style="margin-bottom: 60px; color: var(--on-surface-variant);" data-en="Hidden away from the flops. Only the truly dedicated will find our sanctuary." data-zh="遠離凡俗。只有真正專注的人才能找到我們的聖殿。">遠離凡俗。只有真正專注的人才能找到我們的聖殿。</p>
+            <div class="glass-panel glow-cyan" style="padding: 10px; border-radius: 2rem; position: relative; max-width: 900px; margin: 0 auto; overflow: hidden;">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d155823.1118671569!2d-139.46747225!3d-9.7666667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x766f685c4909f16d%3A0x67390f779872591!2sHiva%20Oa!5e0!3m2!1sen!2s!4v1714290000000!5m2!1sen!2s" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0; border-radius: 1.5rem; filter: invert(90%) hue-rotate(180deg) brightness(0.8) contrast(1.2);" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+                <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); pointer-events: none;">
+                    <span class="material-symbols-outlined" style="color: var(--primary); font-size: 48px; text-shadow: 0 0 20px rgba(255, 36, 224, 0.8);">location_on</span>
+                </div>
+            </div>
+            <div style="margin-top: 40px;">
+                <a href="https://maps.app.goo.gl/9S8Xj1LzY1LzY1Lz8" target="_blank" class="btn btn-secondary">
+                    <span data-en="GET DIRECTIONS" data-zh="獲獲取路線">獲取路線</span>
+                    <span class="material-symbols-outlined">directions</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer style="padding: 80px 0; border-top: 1px solid rgba(255, 255, 255, 0.1);">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 40px;">
+            <div>
+                <h4 class="headline-md" style="color: var(--tertiary); margin-bottom: 10px;" data-en="FLOP DINER" data-zh="佛羅普餐廳">佛羅普餐廳</h4>
+                <p style="color: var(--on-surface-variant); font-size: 14px; margin-bottom: 5px;" data-en="📍 123 Bad Bitch Blvd, Floptropica" data-zh="📍 佛羅普群島辣妹大道123號">📍 佛羅普群島辣妹大道123號</p>
+                <p style="color: var(--on-surface-variant); font-size: 14px; margin-bottom: 5px;" data-en="📞 1-800-STAY-ICONIC" data-zh="📞 1-800-保持標誌性">📞 1-800-保持標誌性</p>
+                <p style="color: var(--on-surface-variant); font-size: 14px; margin-bottom: 15px;" data-en="✉️ service@flopair.com" data-zh="✉️ service@佛羅普航空.com">✉️ service@佛羅普航空.com</p>
+                <p style="color: var(--on-surface-variant); font-size: 10px; letter-spacing: 2px;" data-en="© 2024 FLOPTROPICA UNIVERSITY. ALL RIGHTS RESERVED." data-zh="© 2024 佛羅普大學。保留所有權利。">© 2024 佛羅普大學。保留所有權利。</p>
+            </div>
+            <div style="display: flex; gap: 30px;">
+                <span class="material-symbols-outlined" style="color: var(--primary); cursor: pointer;">favorite</span>
+                <span class="material-symbols-outlined" style="color: var(--tertiary); cursor: pointer;">diamond</span>
+                <span class="material-symbols-outlined" style="color: var(--primary-container); cursor: pointer;">potted_plant</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
